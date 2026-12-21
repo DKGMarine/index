@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bassam &amp; Heba — Engagement</title>
+<meta name="claude:search" content="An engagement ceremony invitation page for Bassam and Heba, in English and Arabic, opening with Bismillah. Guests see the date, a countdown, the venue and time, and buttons to get directions or reply on WhatsApp. It looks like an elegant printed invitation card with a gold arch and two linked rings on a deep plum background.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;500&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6ece6,#1d0f1c);--card:light-dark(#3b1d39,#2c1529);--ink:light-dark(#2a1428,#f3e6e3);--on:#f6e9e4;--gold:#d9b16f;--blush:#e8a9a3;--mute:light-dark(#6d4f69,#c9b2c4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+.ar{font-family:Amiri,serif}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--card);color:var(--on);min-height:100svh;display:grid;place-items:center;padding:32px 16px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,rgba(217,177,111,.18),transparent 60%)}
+.inv{position:relative;width:min(100%,560px);text-align:center;display:grid;gap:18px;justify-items:center}
+.inv svg{width:min(78vw,300px);height:auto}
+.bism{margin:0;font-size:clamp(22px,5vw,28px);color:var(--gold)}
+.kicker{font-size:15px;color:var(--blush);letter-spacing:.02em}
+.names{font-size:clamp(40px,9vw,64px);color:var(--on)}
+.names span{color:var(--gold);font-size:.7em;display:block;margin:.15em 0}
+.arnames{font-size:clamp(26px,6vw,34px);color:var(--gold);margin:0}
+.when{font-family:Marcellus,serif;font-size:clamp(20px,4.6vw,26px);border-block:1px solid rgba(217,177,111,.5);padding:12px 8px;width:100%}
+.when small{display:block;font-family:Jost,sans-serif;font-size:15px;color:var(--blush);margin-top:4px}
+.count{font-size:15px;color:var(--on);opacity:.85}
+.rise{animation:rise 1.2s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+</style>
+<section class="hero">
+  <div class="inv rise">
+    <p class="bism ar" lang="ar" dir="rtl">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ</p>
+    <svg viewBox="0 0 300 300" aria-hidden="true">
+      <defs>
+        <pattern id="lat" width="20" height="20" patternUnits="userSpaceOnUse">
+          <path d="M10 0 L20 10 L10 20 L0 10Z" fill="none" stroke="#d9b16f" stroke-opacity=".28" stroke-width="1"/>
+        </pattern>
+        <clipPath id="arch"><path d="M40 290 V130 A110 110 0 0 1 260 130 V290Z"/></clipPath>
+      </defs>
+      <rect x="0" y="0" width="300" height="300" fill="url(#lat)" clip-path="url(#arch)"/>
+      <path d="M40 290 V130 A110 110 0 0 1 260 130 V290" fill="none" stroke="#d9b16f" stroke-width="2"/>
+      <path d="M54 290 V132 A96 96 0 0 1 246 132 V290" fill="none" stroke="#d9b16f" stroke-opacity=".5" stroke-width="1"/>
+      <g fill="none" stroke-width="7">
+        <circle cx="128" cy="175" r="40" stroke="#d9b16f"/>
+        <circle cx="172" cy="175" r="40" stroke="#e8a9a3"/>
+        <path d="M150 142 A40 40 0 0 1 168 175" stroke="#d9b16f"/>
+      </g>
+      <path d="M128 135 l-9 -12 h18z" fill="#f6e9e4"/>
+      <path d="M150 54 c-8 10 -8 22 0 30 c8 -8 8 -20 0 -30z M150 84 c-14 -2 -24 -10 -28 -20 c12 0 22 8 28 20z M150 84 c14 -2 24 -10 28 -20 c-12 0 -22 8 -28 20z" fill="#e8a9a3"/>
+    </svg>
+    <div class="kicker">Together with their families, you are invited to the engagement of</div>
+    <h1 class="names">Bassam <span>&amp;</span> Heba</h1>
+    <p class="arnames ar" lang="ar" dir="rtl">حفل خطوبة بسام و هبة</p>
+    <div class="when">Friday, December 25, 2026<small id="time"></small></div>
+    <div class="count" id="count"></div>
+  </div>
+</section>
+
+<style>
+.det{padding:56px 16px;display:grid;place-items:center}
+.wrap{width:min(100%,720px);display:grid;gap:28px}
+.det h2{font-size:clamp(30px,6vw,40px);text-align:center}
+.rows{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding-bottom:14px;border-bottom:1px solid color-mix(in srgb,var(--gold) 45%,transparent)}
+.row b{font-weight:500;color:var(--mute)}
+.row p{margin:0}
+.note{background:color-mix(in srgb,var(--blush) 22%,transparent);padding:18px 20px;border-radius:14px;text-align:center}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--card);color:var(--on);text-decoration:none;font-weight:500;border:1px solid var(--gold)}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.arnote{font-size:20px;text-align:center;margin:0}
+footer{text-align:center;padding:28px 16px 40px;color:var(--mute);font-size:14px}
+</style>
+<section class="det">
+  <div class="wrap">
+    <h2>The details</h2>
+    <div class="rows">
+      <div class="row"><b>Date</b><p>Friday, December 25, 2026</p></div>
+      <div class="row"><b>Time</b><p id="t2"></p></div>
+      <div class="row"><b>Venue</b><p id="venue"></p></div>
+      <div class="row"><b>City</b><p>Cairo, Egypt</p></div>
+    </div>
+    <div class="note">We know this is short notice. With so many of our loved ones flying into Cairo this week, we couldn't imagine a better moment to celebrate together. Your presence means the world to us.</div>
+    <p class="arnote ar" lang="ar" dir="rtl">يسعدنا ويشرفنا حضوركم لمشاركتنا فرحتنا</p>
+    <div class="btns" id="btns"></div>
+  </div>
+</section>
+<footer>Bassam &amp; Heba · Cairo · 25.12.2026</footer>
+
+<script>
+{
+  // Fill these in; empty values show "details to follow" or hide the button.
+  const C={
+    time:"",        // e.g. "7:00 PM"
+    venue:"",       // e.g. "The Nile Ritz-Carlton, Corniche El Nil"
+    mapUrl:"",      // Google Maps link
+    whatsapp:""     // RSVP number, digits only with country code, e.g. "201001234567"
+  };
+  const tbc="Details to follow";
+  document.getElementById('time').textContent=C.time?C.time+" · Cairo":"Cairo, Egypt";
+  document.getElementById('t2').textContent=C.time||tbc;
+  document.getElementById('venue').textContent=C.venue||tbc;
+
+  const d=new Date(),today=new Date(d.getFullYear(),d.getMonth(),d.getDate());
+  const days=Math.round((new Date(2026,11,25)-today)/864e5);
+  document.getElementById('count').textContent=days>1?days+" days to go":days===1?"Tomorrow!":days===0?"Today is the day":"Thank you for celebrating with us";
+
+  const b=[];
+  if(C.whatsapp)b.push(['RSVP on WhatsApp','https://wa.me/'+C.whatsapp+'?text='+encodeURIComponent("We'll be there for Bassam & Heba's engagement!"),'']);
+  if(C.mapUrl)b.push(['Get directions',C.mapUrl,C.whatsapp?'alt':'']);
+  document.getElementById('btns').innerHTML=b.map(([t,u,c])=>`<a class="btn ${c}" href="${u}" target="_blank" rel="noopener">${t}</a>`).join('');
+}
+</script>
+</body>
+</html>
